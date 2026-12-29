@@ -1,6 +1,5 @@
 BI work storage use per user
 
-Updated: Tue Dec 29 09:30:18 CST 2026
 
 Size	Used	Avail	Use%
 34T	34T	200G	100%
